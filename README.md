@@ -10,7 +10,7 @@ A real-time radar scanner built with an Arduino Uno R3, an ultrasonic sensor, an
 * **Red LED** (pin 9)
 * **Green LED** (pin 10)
 * **Buzzer** (pin 4)
-* **2x 220 kΩ Resistors** (for the LEDs)
+* **2x 220 Ω Resistors** (for the LEDs)
 * **Breadboard** and **Jumper Wires**
 * **HTML & JavaScript** web radar display
 
