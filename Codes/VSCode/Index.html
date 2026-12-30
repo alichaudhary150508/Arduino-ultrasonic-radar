@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arduino Ultrasonic Radar</title>
+  <style>
+    body {
+      margin: 0;
+      background: #050805;
+      color: #62f51f;
+      font-family: monospace;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+    #controls {
+      margin-bottom: 10px;
+      display: flex;
+      gap: 16px;
+      align-items: center;
+    }
+    button {
+      background: #10260c;
+      color: #62f51f;
+      border: 1px solid #62f51f;
+      padding: 8px 14px;
+      font-family: monospace;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #1b3d14;
+    }
+    canvas {
+      border: 1px solid #1f4d14;
+      background: #000000;
+      max-width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <div id="controls">
+    <button id="connectBtn">Connect to Arduino (9600)</button>
+    <span id="status">Disconnected</span>
+  </div>
+  <canvas id="radarCanvas" width="1000" height="600"></canvas>
+  <script src="Radar.js"></script>
+</body>
+</html>
